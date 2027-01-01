@@ -8,11 +8,10 @@ export function SaveButton() {
   return (
     <button
       type="button"
-      aria-pressed={saved}
       onClick={() => setSaved(!saved)}
       className="mt-3 rounded-lg border px-3 py-1"
     >
-      {saved ? "Saved" : "Save"}
+      {saved ? "Remove from saved" : "Save"}
     </button>
   );
 }
